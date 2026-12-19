@@ -1,0 +1,13 @@
+[project]
+name = "spectra-to-temperature"
+version = "0.1.0"
+description = "Temperature retrieval from simulated IASI-like infrared spectra: neural networks vs optimal estimation"
+requires-python = ">=3.10"
+dependencies = ["numpy", "torch", "matplotlib"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["satret"]

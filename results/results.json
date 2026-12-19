@@ -1,0 +1,83 @@
+{
+  "n_train": 60000,
+  "n_test": 300,
+  "channels": 340,
+  "levels": 40,
+  "prior_only_T_rmse_K": 4.44,
+  "tests": {
+    "nominal noise (0.3 K)": {
+      "optimal estimation": {
+        "T_rmse_troposphere_K": 0.67,
+        "T_rmse_stratosphere_K": 2.23,
+        "Ts_rmse_K": 0.12,
+        "coverage90_T": 0.894,
+        "coverage90_Ts": 0.917
+      },
+      "neural net (clear-sky training)": {
+        "T_rmse_troposphere_K": 0.68,
+        "T_rmse_stratosphere_K": 2.25,
+        "Ts_rmse_K": 0.12,
+        "coverage90_T": 0.885,
+        "coverage90_Ts": 0.97
+      },
+      "neural net (trained with clouds)": {
+        "T_rmse_troposphere_K": 0.9,
+        "T_rmse_stratosphere_K": 2.25,
+        "Ts_rmse_K": 1.46,
+        "coverage90_T": 0.886,
+        "coverage90_Ts": 0.98
+      }
+    },
+    "degraded noise (1.0 K)": {
+      "optimal estimation": {
+        "T_rmse_troposphere_K": 1.53,
+        "T_rmse_stratosphere_K": 3.53,
+        "Ts_rmse_K": 0.35,
+        "coverage90_T": 0.617,
+        "coverage90_Ts": 0.447
+      },
+      "neural net (clear-sky training)": {
+        "T_rmse_troposphere_K": 1.55,
+        "T_rmse_stratosphere_K": 3.49,
+        "Ts_rmse_K": 0.38,
+        "coverage90_T": 0.623,
+        "coverage90_Ts": 0.523
+      },
+      "neural net (trained with clouds)": {
+        "T_rmse_troposphere_K": 2.06,
+        "T_rmse_stratosphere_K": 3.53,
+        "Ts_rmse_K": 3.36,
+        "coverage90_T": 0.622,
+        "coverage90_Ts": 0.663
+      }
+    },
+    "unseen clouds (20-80% cover)": {
+      "optimal estimation": {
+        "T_rmse_troposphere_K": 5.86,
+        "T_rmse_stratosphere_K": 2.23,
+        "Ts_rmse_K": 11.85,
+        "coverage90_T": 0.801,
+        "coverage90_Ts": 0.0
+      },
+      "neural net (clear-sky training)": {
+        "T_rmse_troposphere_K": 5.86,
+        "T_rmse_stratosphere_K": 2.28,
+        "Ts_rmse_K": 11.84,
+        "coverage90_T": 0.79,
+        "coverage90_Ts": 0.0
+      },
+      "neural net (trained with clouds)": {
+        "T_rmse_troposphere_K": 1.62,
+        "T_rmse_stratosphere_K": 2.25,
+        "Ts_rmse_K": 3.7,
+        "coverage90_T": 0.884,
+        "coverage90_Ts": 0.817
+      }
+    }
+  },
+  "timing_ms_per_spectrum": {
+    "optimal estimation": 38.07,
+    "neural net": 0.0057
+  },
+  "runtime_s": 125
+}
